@@ -189,17 +189,6 @@ I enjoy going deep into systems — from hardware interfaces and industrial comm
 
 My long-term goal is to become a **Device Software / Automation Control Architect**, while developing deep expertise in **Machine Vision, AI, and Software Architecture**.
 
-## 🚀 Current Projects
-
-- 📂 [FindMind](https://github.com/AndyFree96/FileMind) - A cross-platform file monitoring desktop app
-- ⚡ [zap](https://github.com/AndyFree96/zap) - A blazing-fast developer port and process manager for the command line
-- 🌐 [EasyMock](https://github.com/AndyFree96/easy-mock) - EasyMock is a lightweight API mocking platform that helps frontend developers create mock REST APIs, manage responses, and speed up frontend-backend development
-- 💡 [GitIgnore.Cli](https://github.com/AndyFree96/gitignore.cli) - Interactive .gitignore generator CLI built with Spectre.Console
-- 📢 [comm-scope](https://github.com/AndyFree96/comm-scope) - A developer-focused traffic monitor for Serial / TCP / UDP
-- 🌊 [source-dive](https://github.com/AndyFree96/source-dive) - Dive into the source code
-- 🌌 [physics-lab](https://github.com/AndyFree96/physics-lab) - Interactive physics & simulation playground build with web technologies
-- 🧠 [know-flow](https://github.com/AndyFree96/know-flow) - 一个轻量、易理解、可扩展的 RAG 知识库问答系统
-
 ## GitHub Activity
 
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=AndyFree96&hide_border=true)
