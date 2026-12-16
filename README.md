@@ -17,28 +17,28 @@ I build software that connects **code, machines, vision, and the real world**.
         <tr>
             <td align="center" width="96">
                 <a href="#macropower-tech">
-                    <img src="https://techstack-generator.vercel.app/python-icon.svg" width="48" height="48" alt="Python" />
+                    <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
                 </a>
                 <br>Python
             </td>
             <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/js-icon.svg" width="48" height="48" alt="JavaScript" />
+                <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
                 <br>JavaScript
             </td>
             <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="48" height="48" alt="C++" />
+                <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
                 <br>C++
             </td>
             <td align="center" width="96">
-                <img src="https://profilinator.rishav.dev/skills-assets/c-original.svg" width="48" height="48" alt="C" />
+                <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
                 <br>C
             </td>
             <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="48" height="48" alt="MySQL" />
+                <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
                 <br>MySQL
             </td>
             <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="48" height="48" alt="TypeScript" />
+                <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
                 <br>TypeScript
             </td>
             <td align="center" width="96">
@@ -46,7 +46,7 @@ I build software that connects **code, machines, vision, and the real world**.
                 <br>Rust
             </td>
             <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="48" height="48" alt="C#" />
+                <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" />
                 <br>C#
             </td>
             <td align="center" width="96">
@@ -60,11 +60,11 @@ I build software that connects **code, machines, vision, and the real world**.
                 <br>Scikit-learn
             </td>
             <td align="center" width="96">
-                <img src="https://techstack-generator.vercel.app/github-icon.svg" width="48" height="48" alt="Github" />
+                <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="Github" />
                 <br>Github
             </td>
             <td align="center" width="96">
-                <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
+                <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
                 <br>Git
             </td>
             <td align="center" width="96">
@@ -106,8 +106,8 @@ I build software that connects **code, machines, vision, and the real world**.
                 <br>Matplotlib
             </td>
             <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VsCode" />
-                <br>VsCode
+                <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VSCode" />
+                <br>VSCode
             </td>
             <td align="center" width="96">
                 <img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" width="48" height="48" alt="Seaborn" />
@@ -118,7 +118,7 @@ I build software that connects **code, machines, vision, and the real world**.
                 <br>PyTorch
             </td>
             <td align="center" width="96">
-                <img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" width="48" height="48" alt="Docker" />
+                <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
                 <br>Docker
             </td>
             <td align="center" width="96">
@@ -126,7 +126,7 @@ I build software that connects **code, machines, vision, and the real world**.
                 <br>SciPy
             </td>
             <td align="center" width="96">
-                <img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" width="48" height="48" alt="Linux" />
+                <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
                 <br>Linux
             </td>
         </tr>
@@ -140,11 +140,11 @@ I build software that connects **code, machines, vision, and the real world**.
                 <br>Vue
             </td>
             <td align="center" width="96">
-                <img src="https://profilinator.rishav.dev/skills-assets/dot-net-original-wordmark.svg" width="48" height="48" alt=".NET" />
+                <img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt=".NET" />
                 <br>.NET
             </td>
             <td align="center" width="96">
-                <img src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" width="48" height="48" alt="Java" />
+                <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
                 <br>Java
             </td>
             <td align="center" width="96">
@@ -152,11 +152,11 @@ I build software that connects **code, machines, vision, and the real world**.
                 <br>Matlab
             </td>
             <td align="center" width="96">
-                <img src="https://profilinator.rishav.dev/skills-assets/powershell.png" width="48" height="48" alt="PowerShell" />
+                <img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" alt="PowerShell" />
                 <br>PowerShell
             </td>
             <td align="center" width="96">
-                <img src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" width="48" height="48" alt="GitLab" />
+                <img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab" />
                 <br>GitLab
             </td>
             <td align="center" width="96">
