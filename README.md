@@ -1,218 +1,124 @@
-## Hi, I'm Anthony 👋
+# Hi, I'm Anthony 👋
 
-**Software Engineer → Automation & Device Development**
+**Software Engineer | System Architecture | Open Source Developer**
 
-I build software that connects **code, machines, vision, and the real world**.
+I enjoy building software, exploring how systems work, and turning ideas into practical engineering projects.
+
+My interests span software architecture, industrial automation, machine vision, developer tools, and open-source software.
 
 - 💻 Software Engineering · System Design · Software Architecture
-- 🏭 Automation Equipment · Industrial Control · Device Software
-- 👁️ Machine Vision · HALCON · Image Processing
-- 🤖 AI / LLM · Deep Learning · Computer Vision
-- 🧰 Developer Tools · Cross-platform Applications · Open Source
-- ⚙️ C# / .NET · TypeScript · Node.js · Python · Rust
-- 🚀 Building practical software systems from low-level device interfaces to high-level applications
+- 🏭 Industrial Automation · Device Software · Motion Control
+- 👁️ Computer Vision · Machine Vision · Image Processing
+- 🤖 AI Engineering · Deep Learning · LLM Applications
+- 🧰 Developer Tools · CLI Applications · Browser Extensions
+- 🌍 Open Source · Cross-platform Development
+- ⚙️ C# / .NET · TypeScript · JavaScript · Python · Rust · C++
 
-<div style="display: flex; align-items: flex-start; align: center">
-    <table align="center">
-        <tr>
-            <td align="center" width="96">
-                <a href="#macropower-tech">
-                    <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
-                </a>
-                <br>Python
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-                <br>JavaScript
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
-                <br>C++
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
-                <br>C
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
-                <br>MySQL
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
-                <br>TypeScript
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" />
-                <br>Rust
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" />
-                <br>C#
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="Go" />
-                <br>Go
-            </td>
-        </tr>
-        <tr>
-            <td align="center" width="96">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="48" height="48" alt="Scikit-learn" />
-                <br>Scikit-learn
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="Github" />
-                <br>Github
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-                <br>Git
-            </td>
-            <td align="center" width="96">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="48" height="48" alt="Keras" />
-                <br>Keras
-            </td>
-            <td align="center" width="96">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pandas_logo.svg" width="48" height="48" alt="Pandas" />
-                <br>Pandas
-            </td>
-            <td align="center" width="96">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" width="48" height="48" alt="NumPy" />
-                <br>NumPy
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV" />
-                <br>OpenCV
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-                <br>MongoDB
-            </td>
-            <td align="center" width="96">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg" width="48" height="48" alt="Jupyter" />
-                <br>Jupyter
-            </td>
-        </tr>
-        <tr>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-                <br>MongoDB
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Nodejs" />
-                <br>Nodejs
-            </td>
-            <td align="center" width="96">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" width="48" height="48" alt="Matplotlib" />
-                <br>Matplotlib
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VSCode" />
-                <br>VSCode
-            </td>
-            <td align="center" width="96">
-                <img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" width="48" height="48" alt="Seaborn" />
-                <br>Seaborn
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" />
-                <br>PyTorch
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
-                <br>Docker
-            </td>
-            <td align="center" width="96">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/SCIPY_2.svg" width="48" height="48" alt="SciPy" />
-                <br>SciPy
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-                <br>Linux
-            </td>
-        </tr>
-        <tr>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite" />
-                <br>Vite
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="vue" />
-                <br>Vue
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt=".NET" />
-                <br>.NET
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
-                <br>Java
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=matlab" width="48" height="48" alt="Matlab" />
-                <br>Matlab
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" alt="PowerShell" />
-                <br>PowerShell
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab" />
-                <br>GitLab
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-                <br>HTML
-            </td>
-            <td align="center" width="96">
-                <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" />
-                <br>CSS
-            </td>
-        </tr>
-    </table>
-</div>
+---
 
-## About Me
+## 🛠️ Tech Stack
 
-I'm a software engineer transitioning into **automation equipment and intelligent manufacturing**, with a strong interest in building reliable software systems for machines.
+### Programming Languages
 
-My current focus sits at the intersection of:
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,python,rust,cpp,c,go" />
+</p>
 
-- 🏭 Automation Equipment Development
-- 👁️ Machine Vision
-- 🧱 Software Architecture
-- ⚙️ Industrial Control
-- 🤖 AI / LLM
-- 💻 Developer Tools
-- 🌍 Cross-platform Applications
+### Frameworks & Technologies
 
-I enjoy going deep into systems — from hardware interfaces and industrial communication to algorithms, application architecture and developer tooling.
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nodejs,vite,opencv,pytorch,docker,linux,git,github" />
+</p>
 
-My long-term goal is to become a **Device Software / Automation Control Architect**, while developing deep expertise in **Machine Vision, AI, and Software Architecture**.
+### Tools & Environment
 
-## GitHub Activity
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,rider,powershell,bash,gitlab,sqlite,mysql" />
+</p>
 
-![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=AndyFree96&hide_border=true)
+---
 
-## 📚 Writing & Learning
+## 👨‍💻 About Me
 
-I also document things I'm learning through technical articles and notes.
+I'm a software engineer passionate about understanding systems deeply and building reliable, maintainable software.
 
-Topics include:
+I believe great software comes from combining solid engineering fundamentals, thoughtful architecture, and continuous experimentation.
 
-- Machine Learning
-- LLMs
-- Computer Vision
-- Machine Vision
-- YOLO
-- Node.js
-- Software Architecture
-- C# / .NET / TypeScript / JavaScript / Node.js / C++ / Python
-- Open-source source code analysis
-- Algorithms & Data Structures
+My current areas of exploration include:
 
-Writing is part of my learning process:
+- **Software Architecture** — Designing modular, extensible, and maintainable systems.
+- **Industrial Automation** — Building reusable device software and industrial control systems.
+- **Machine Vision** — Exploring image processing, visual inspection, and vision-guided applications.
+- **AI Engineering** — Learning deep learning, computer vision, and practical LLM applications.
+- **Developer Tools** — Building tools that improve developer productivity and workflows.
+- **Open Source** — Studying excellent codebases, contributing to projects, and building useful software.
 
-**Learn → Build → Analyze → Write → Share**
+My long-term goal is to become an engineer who can design and build complete software products — from low-level components to large-scale systems.
+
+---
+
+## 🚀 What I'm Building
+
+I enjoy learning through real projects rather than studying technologies in isolation.
+
+Some areas I'm actively working on:
+
+| Area | Focus |
+|---|---|
+| 🧱 Software Architecture | Modular systems, design patterns, reusable components |
+| 🏭 Device Software | Industrial control, motion systems, equipment architecture |
+| 👁️ Machine Vision | Image processing, defect detection, visual inspection |
+| 🧰 Developer Tools | CLI tools, browser extensions, productivity utilities |
+| 🦀 Rust Projects | Systems programming, networking, performance |
+| 🌐 Web Development | TypeScript, Node.js, Vue, cross-platform applications |
+
+I also enjoy reading source code from mature open-source projects to understand their design decisions and implementation details.
+
+---
+
+## 📚 Learning & Writing
+
+I document my learning process through technical articles, engineering notes, and open-source projects.
+
+Topics I enjoy exploring:
+
+- Software Architecture & Design Patterns
+- Programming Language Internals
+- Open Source Code Analysis
+- Data Structures & Algorithms
+- Rust & Systems Programming
+- C# / .NET & TypeScript / Node.js
+- Industrial Automation & Machine Vision
+- AI Engineering & Computer Vision
+- Developer Productivity & Engineering Tools
+
+My learning philosophy:
+
+**Learn → Explore → Build → Analyze → Write → Share**
+
+I believe the best way to understand a technology is to build something with it, study its implementation, and share what I've learned.
+
+---
+
+## 📈 GitHub Activity
+
+![Github Stats](https://github-readme-stats.vercel.app/api?username=Andyfree96&theme=default&show_icons=true&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AndyFree96&layout=compact&hide_border=true&theme=transparent)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=AndyFree96&hide_border=true&theme=transparent)
+
+---
+
+## 🌱 Currently Exploring
+
+- Rust for systems programming and practical applications
+- Software architecture through real-world open-source projects
+- Machine vision and industrial inspection systems
+- Building useful developer tools and browser extensions
+- AI-powered applications and engineering workflows
+
+---
 
 ## 📫 Connect
 
@@ -224,20 +130,14 @@ Writing is part of my learning process:
 [![Email](https://img.shields.io/badge/Email-anthonyfree96@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anthonyfree96@gmail.com)
 [![Blog](https://img.shields.io/badge/-andyfree96-FF5722?style=flat-square&logo=hugo&logoColor=white)](https://andyfree96.github.io/)
 
-## ☕ Support My Work
+---
 
-If my projects or articles help you, you can support my open-source work.
+## ⚡ A Few Things I Believe
 
-[Buy Me a Coffee](https://afdian.com/a/andyfree96) 
+> Build things that are useful.
+>
+> Understand things deeply.
+>
+> Keep learning, keep experimenting, and never stop creating.
 
-[赞赏支持](https://afdian.com/a/andyfree96)
-
-## ⚡ Let's Build Something
-
-If you're interested in:
-
-**Software Architecture · Automation · Machine Vision · AI · Developer Tools · Open Source**
-
-feel free to connect.
-
-> Build systems. Understand deeply. Share what you learn.
+**Thanks for visiting my profile!** ⭐
