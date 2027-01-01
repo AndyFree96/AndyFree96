@@ -100,16 +100,6 @@ I believe the best way to understand a technology is to build something with it,
 
 ---
 
-## 📈 GitHub Activity
-
-![Github Stats](https://github-readme-stats.vercel.app/api?username=Andyfree96&theme=default&show_icons=true&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AndyFree96&layout=compact&hide_border=true&theme=transparent)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=AndyFree96&hide_border=true&theme=transparent)
-
----
-
 ## 🌱 Currently Exploring
 
 - Rust for systems programming and practical applications
